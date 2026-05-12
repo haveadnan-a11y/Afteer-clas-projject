@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Media Adventure</title>
+</head>
+
+<body>
+
+    <h1 align="center">My Media Adventure</h1>
+
+    <hr>
+
+    <h2>About Cars and Bikes</h2>
+
+    <p>
+        Cars and bikes are very popular vehicles.
+        People use them for travelling, racing and fun.
+        Some vehicles are famous for speed while others are famous for comfort.
+    </p>
+
+    <hr>
+
+    <h2>Car Image</h2>
+
+    <img src="car.jpg" height="300" width="500">
+
+    <p>
+        This is a sports car image.
+    </p>
+
+    <hr>
+
+    <h2>Bike Image</h2>
+
+    <img src="bike.jpg" height="300" width="500">
+
+    <p>
+        This is a superbike image.
+    </p>
+
+    <hr>
+
+    <h2>Audio Section</h2>
+
+    <audio controls>
+
+        <source src="audio.mp3" type="audio/mp3">
+
+    </audio>
+
+    <p>
+        This audio can contain engine sounds or music.
+    </p>
+
+    <hr>
+
+    <h2>Video Section</h2>
+
+    <video controls height="300" width="500">
+
+        <source src="video.mp4" type="video/mp4">
+
+    </video>
+
+    <p>
+        This is a car racing video.
+    </p>
+
+    <hr>
+
+    <h2>Iframe Section</h2>
+
+    <iframe width="560"
+            height="315"
+            src="https://www.youtube.com/embed/tgbNymZ7vqY">
+    </iframe>
+
+    <p>
+        The iframe is used to embed YouTube videos.
+    </p>
+
+    <hr>
+
+    <h2>Vehicle Table</h2>
+
+    <table border="1">
+
+        <tr>
+            <th>Vehicle</th>
+            <th>Type</th>
+            <th>Speed</th>
+        </tr>
+
+        <tr>
+            <td>Ferrari</td>
+            <td>Car</td>
+            <td>Fast</td>
+        </tr>
+
+        <tr>
+            <td>Kawasaki Ninja</td>
+            <td>Bike</td>
+            <td>Very Fast</td>
+        </tr>
+
+    </table>
+
+    <hr>
+
+    <h2>Favorite Vehicles</h2>
+
+    <ul>
+        <li>Lamborghini</li>
+        <li>Bugatti</li>
+        <li>BMW Bike</li>
+        <li>Ducati</li>
+    </ul>
+
+    <hr>
+
+    <h3 align="center">Created by Student</h3>
+
+</body>
+</html>
